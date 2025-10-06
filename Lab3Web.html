@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Dropdown & Listbox</title>
+</head>
+<body>
+    <h2>Form Dropdown dan Listbox Multiple</h2>
+    
+
+    <form action="proses.php" method="post">
+        <fieldset>
+            <legend>Data Pilihan</legend>
+
+            <!-- Dropdown -->
+             <p><strong>Nama:</strong> Ibnu Nazhif Alamsyah<br>
+                <strong>NIM:</strong> 312410094</p>
+            <p>
+                <label>Jurusan:</label>
+                <select name="jurusan">
+                    <option>Teknik Informatika</option>
+                    <option>Teknik Lingkungan</option>
+                    <option>Teknik Industri</option>
+                    <option>Akuntansi</option>
+                </select>
+            </p>
+
+            <!-- Listbox Multiple -->
+            <p>
+                <label>Jenis Kelamin:</label><br>
+                <select name="Jenis Kelamin[]" multiple size="4">
+                    <option>Laki-Laki</option>
+                    <option>Perempuan</option>
+                </select>
+            </p>
+
+            <p><input type="submit" value="Kirim"></p>
+        </fieldset>
+    </form>
+</body>
+</html>
